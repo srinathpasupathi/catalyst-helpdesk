@@ -4,6 +4,8 @@ A small helpdesk on Catalyst by Zoho: customers raise tickets and reply, agents 
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 **Not tested live: signing in, and that one real customer cannot see the tickets of another.** Both were tested only with made-up people. Do the check at the end of [step 4](#4-deploy) before you use this with real customers.
 
 - Customers see their own tickets and nothing else. Somebody else's ticket gives the same "No such ticket" as one that does not exist.
