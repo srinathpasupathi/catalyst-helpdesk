@@ -218,6 +218,10 @@ A conditional UPDATE is not a lock; use an insert into a unique column.
 
 If you need email or chat channels, business hours, reports or many teams, use a finished helpdesk product. Use this when you want a small ticket flow inside your own app, or a pattern for keeping private rows away from the people they are about.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals): submit, approve and reject expenses with an audit trail

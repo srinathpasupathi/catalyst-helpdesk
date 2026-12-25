@@ -26,7 +26,7 @@ A helpdesk on Catalyst by Zoho. One web client, one Advanced I/O function, four 
 - `zcAuth.init(req, { scope: 'user' })` throws `app/AUTH_ERROR` or `app/INVALID_CREDENTIAL` for a signed-out visitor.
 - Log only `code`, `statusCode` and `message` of an SDK error, never the whole object. It can contain request headers with tokens.
 - `executeZCQLQuery` is a method of `Datastore` and returns rows wrapped as `{ TableName: { ... } }`. Numbers come back as text.
-- Measured on 25 December 2026 in the Development environment: a SELECT without LIMIT returned at most 300 rows without a warning, and a larger LIMIT was refused. Read in pages. `LIMIT 1,300` is the first page: rows count from 1, and `LIMIT 0,300` gives the same rows.
+- Measured on 25 December 2026 in the Development environment: a SELECT without LIMIT returned at most 300 rows by default without a warning, and a larger LIMIT was refused. Read in pages. `LIMIT 1,300` is the first page: rows count from 1, and `LIMIT 0,300` gives the same rows.
 - Failed calls can reject with a plain object `{ statusCode, code, message }`, not an `Error`.
 - The SDK repeats a request after a connection error, writes included. An insert can report a duplicate of itself. Read the row back and compare.
 - A conditional UPDATE is not a lock; use an insert into a unique column.
@@ -45,3 +45,7 @@ A helpdesk on Catalyst by Zoho. One web client, one Advanced I/O function, four 
 - Every change of status, assignee or due time goes through `change()` in `tickets.js`. The unique insert into `Changes` decides who was first. Never write these columns of `Tickets` directly.
 - `load()` calls `settle()`, which repairs the copy in `Tickets`. Keep it.
 - App users and agents get no permissions on the tables. `getStore()` runs only after `getUser()`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
