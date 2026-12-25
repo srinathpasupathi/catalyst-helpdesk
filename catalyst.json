@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "targets": ["helpdesk_api"],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client",
+    "scripts": {
+      "predeploy": "npm run build",
+      "preserve": "npm run build"
+    }
+  }
+}

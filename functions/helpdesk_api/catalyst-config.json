@@ -1,0 +1,14 @@
+{
+  "deployment": {
+    "name": "helpdesk_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "AGENT_ROLES": "Agent",
+      "REPLY_HOURS": "high=4,normal=24,low=72"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

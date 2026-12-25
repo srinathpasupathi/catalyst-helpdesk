@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helpdesk</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Helpdesk</h1>
+    <p id="who" hidden><span id="name"></span> <button id="sign-out" type="button" class="plain">Sign out</button></p>
+  </header>
+  <main>
+    <p id="notice" role="status"></p>
+
+    <section id="signed-out" hidden>
+      <p>Sign in to ask for help or to answer a ticket.</p>
+      <button id="sign-in" type="button">Sign in</button>
+    </section>
+
+    <section id="list" hidden aria-labelledby="list-title">
+      <h2 id="list-title">Tickets</h2>
+      <label id="view-label" hidden>Show
+        <select id="view">
+          <option value="active">Open and waiting</option>
+          <option value="mine">Assigned to me</option>
+          <option value="overdue">Overdue</option>
+          <option value="all">All</option>
+        </select>
+      </label>
+      <ul id="tickets" class="list"></ul>
+      <button id="more" type="button" class="plain" hidden>Show more</button>
+    </section>
+
+    <section id="new" hidden aria-labelledby="new-title">
+      <h2 id="new-title">New ticket</h2>
+      <form id="new-form">
+        <label>Subject <input name="subject" maxlength="200" autocomplete="off" required></label>
+        <label>How urgent is it? <select name="urgency"></select></label>
+        <label>What happened? <textarea name="body" rows="5" maxlength="5000" required></textarea></label>
+        <button>Send</button>
+      </form>
+    </section>
+
+    <section id="ticket" hidden aria-labelledby="subject">
+      <button id="back" type="button" class="link">Back to the list</button>
+      <h2 id="subject" tabindex="-1"></h2>
+      <p id="facts" class="small"></p>
+      <div id="agent-tools" class="actions" hidden>
+        <label>Assigned to <select id="assignee"></select></label>
+        <div id="status-buttons" class="actions"></div>
+      </div>
+      <div id="messages"></div>
+      <form id="reply-form">
+        <label>Reply <textarea name="body" rows="4" maxlength="5000" required></textarea></label>
+        <button>Send reply</button>
+      </form>
+      <form id="note-form" hidden>
+        <label>Internal note, customers never see this <textarea name="body" rows="3" maxlength="5000" required></textarea></label>
+        <button class="plain">Save note</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

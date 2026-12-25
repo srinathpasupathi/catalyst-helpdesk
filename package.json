@@ -1,0 +1,18 @@
+{
+  "name": "catalyst-helpdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small helpdesk on Catalyst by Zoho",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci && npm ci --prefix functions/helpdesk_api",
+    "build": "esbuild web/auth.js --bundle --format=esm --platform=browser --target=es2022 --minify --legal-comments=eof --outfile=client/auth.bundle.js",
+    "dev": "npm run build && node dev/server.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@zcatalyst/auth": "1.0.1",
+    "esbuild": "0.28.2"
+  }
+}
