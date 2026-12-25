@@ -218,6 +218,15 @@ A conditional UPDATE is not a lock; use an insert into a unique column.
 
 If you need email or chat channels, business hours, reports or many teams, use a finished helpdesk product. Use this when you want a small ticket flow inside your own app, or a pattern for keeping private rows away from the people they are about.
 
+## Related examples
+
+- [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals): submit, approve and reject expenses with an audit trail
+- [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking): take bookings without double booking
+- [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board): collect ideas and votes from visitors
+- [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter): start a multi-tenant web app with workspaces and roles
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT. `npm run build` puts parts of the Apache-2.0 licensed `@zcatalyst` packages into `client/auth.bundle.js`.
